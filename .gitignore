@@ -1,0 +1,18 @@
+# Raw H&M Kaggle data: too large for GitHub, and the competition rules
+# do not allow redistributing it. See README for how to download it.
+*.zip
+articles.csv
+customers.csv
+transactions_train.csv
+images/
+
+# Built datasets and intermediate arrays (regenerate with the scripts)
+final_data/
+.work/*
+!.work/resize.py
+
+# OS / editor
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1,AUC,Train time (s)
+Logistic Regression,0.69,0.447,0.653,0.53,0.744,0.139
+Decision Tree,0.671,0.428,0.663,0.52,0.732,0.488
+Random Forest,0.695,0.451,0.637,0.528,0.743,12.793
+Gradient Boosted Trees,0.689,0.446,0.646,0.527,0.744,4.699
+Neural Network (PyTorch MLP),0.681,0.438,0.663,0.527,0.743,11.626

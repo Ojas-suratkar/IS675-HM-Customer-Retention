@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1,AUC,Train time (s)
+Decision Tree,0.59,0.597,0.586,0.589,0.857,6.337
+Random Forest,0.804,0.806,0.798,0.8,0.97,33.847
+Gradient Boosted Trees,0.832,0.831,0.825,0.827,0.978,53.031
+CNN (PyTorch),0.86,0.858,0.855,0.856,0.986,1858.918
